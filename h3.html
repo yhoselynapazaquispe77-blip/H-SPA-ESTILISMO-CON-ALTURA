@@ -1,0 +1,97 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservas H SPA - Estilismo con Altura</title>
+<link rel="stylesheet" href="reservas.css">
+<link rel="stylesheet" href="h3.css">
+</head>
+<body>
+<header class="header">
+<nav class="navbar">
+<div class="container">
+<img src="D:\tarea\09b9d7ad-3ae2-4e0e-8a8a-e5234004a1e0.png" width="100" height="100"><h1 class="logo">H SPA - Estilismo con Altura</img></h1>
+<ul class="nav-links">
+<li><a href="prueva.html">Inicio</a></li>
+ <li><a href="h7.html">Biografía</a></li>
+<li><a href="h4.html">Servicios</a></li>
+<li><a href="h2.html">Promociones Mensuales</a></li>
+<li><a href="h5.html">Talleres</a></li>
+<li><a href="h6.html">Desarrollados</a></li>
+</ul>
+</div>
+</nav>
+<div class="banner">
+<h2>Haz tu Reserva</h2>
+<p>Selecciona tu servicio y contáctanos de manera rápida y sencilla.</p>
+</div>
+</header>
+
+
+<main class="container">
+<section id="reservas" class="reservas-section">
+<form action="https://wa.me/59163102848" method="get" target="_blank" class="reserva-form">
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+
+<label for="telefono">Teléfono:</label>
+<input type="tel" id="telefono" name="telefono" placeholder="Número de teléfono" required>
+
+
+<label for="servicio">Servicio:</label>
+<select id="servicio" name="servicio" required>
+<option value="corte">Maquillaje</option>
+<option value="corte">Maquillaje social</option>
+<option value="corte">Maquillaje folcloriko</option>
+<option value="facial">Peinados</option>
+<option value="masaje">Permanente</option>
+<option value="coloracion">Alizado</option>
+<option value="manicure">Tintes</option>
+<option value="corte">Cortes</option>
+<option value="corte">Perfilado</option>
+<option value="corte">Liftin</option>
+<option value="corte">Limpieza facial</option>
+<option value="corte">Aclaracion de piel</option>
+<option value="corte">Extenciones de pertañas</option>
+</select>
+
+
+<label for="fecha">Fecha deseada:</label>
+<input type="date" id="fecha" name="fecha" required>
+
+
+<button type="submit" class="btn-reserva">Reservar por WhatsApp</button>
+</form>
+
+
+<div class="redes">
+<h3>Síguenos en nuestras redes sociales:</h3>
+<ul class="social-links">
+<li><a href="https://www.facebook.com/HSpaEstilismo" target="_blank">Facebook</a></li>
+<li><a href="https://www.tiktok.com/@h.spa.estilismo8?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a></li>
+
+</ul>
+</div>
+
+
+<div class="ubicacion">
+<h3>Visítanos en:</h3>
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3803.234556128839!2d-68.1769574845609!3d-16.502235188616727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915f9ad7c5f3b90b%3A0x4a8f65d4f1c5b7b2!2sGR44%2BG29%2C%20El%20Alto%2C%20Bolivia!5e0!3m2!1ses!2sbo!4v1696761234567!5m2!1ses!2sbo"
+width="100%" height="350" style="border:0; border-radius:16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</section>
+</main>
+
+
+<footer class="footer">
+<p>&copy; <span id="year"></span> H SPA - Estilismo con Altura. Todos los derechos reservados, contactanos al N°63102848.</p>
+</footer>
+
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

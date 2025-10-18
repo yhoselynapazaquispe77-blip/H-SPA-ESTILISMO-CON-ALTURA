@@ -1,0 +1,128 @@
+:root {
+  --gold-1: #D4AF37;
+  --gold-2: #FFD700;
+  --black-1: #0b0b0b;
+  --white-1: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, var(--gold-1), var(--black-1));
+  color: var(--white-1);
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg, var(--black-1), var(--gold-2));
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  z-index: 1000;
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.logo-text {
+  color: var(--white-1);
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--white-1);
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.nav-links a:hover, .nav-links a.active {
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+  color: #000;
+}
+
+.banner {
+  text-align: center;
+  padding: 140px 20px 60px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 16px;
+  margin-top: 60px;
+}
+.banner h2 {
+  color: var(--gold-2);
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.banner p {
+  font-size: 1.2rem;
+}
+
+
+.dev-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+.dev-card {
+  background: rgba(0,0,0,0.6);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  text-align: center;
+  padding: 30px;
+  width: 300px;
+  transition: transform 0.3s;
+}
+.dev-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 15px var(--gold-2);
+}
+.dev-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold-2);
+  margin-bottom: 15px;
+}
+.dev-card h3 {
+  color: var(--gold-2);
+  margin-bottom: 8px;
+}
+.dev-card p {
+  font-size: 1rem;
+  color: var(--white-1);
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  margin-top: 40px;
+}

@@ -1,0 +1,61 @@
+<html lang="es">
+<head>
+<link rel="stylesheet" href="h6.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrolladores - H Spa Estilismo con Altura</title>
+  <link rel="stylesheet" href="desarrolladores.css">
+</head>
+
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo-container">
+          <img src="D:\tarea\09b9d7ad-3ae2-4e0e-8a8a-e5234004a1e0.png" alt="Logo H Spa" class="logo-img">
+          <h1 class="logo-text">H SPA - Estilismo con Altura</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="prueva.html">Inicio</a></li>
+		  <li><a href="h7.html">Biografía</a></li>
+          <li><a href="h4.html">Servicios</a></li>
+          <li><a href="h2.html">Promociones Mensuales</a></li>
+          <li><a href="h5.html">Talleres</a></li>
+          <li><a href="h3.html">Reservas</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="banner">
+      <h2>Equipo de Desarrolladores</h2>
+      <p>Conoce a quienes hicieron posible esta página web</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="dev-section">
+
+      <div class="dev-card">
+        <img src="D:\tarea\l1.gif" alt="Luis Radumir Apaza Quispe">
+        <h3>Luis Radumir Apaza Quispe</h3>
+        <p>Desarrollador principal del proyecto. Responsable del diseño visual, estructura HTML y estilo general del sitio web.</p>
+      </div>
+
+      <div class="dev-card">
+        <img src="D:\tarea\j1.gif" alt="José Luis Janco Mamani">
+        <h3>José Luis Janco Mamani</h3>
+        <p>Co-desarrollador del proyecto. Encargado de los detalles de interacción, maquetado y optimización de las páginas.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> H SPA - Estilismo con Altura. Todos los derechos reservados, contactanos al N°63102848.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
